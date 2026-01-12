@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard | Bartender RPG</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+<header class="header">
+  <h2>Bartender Academy</h2>
+</header>
+
+
+
+<main class="content">
+    <section class="status-card">
+        <p>Nível: <strong id="level">1</strong></p>
+        <p>XP: <strong id="xp-text">50</strong></p>
+        <div class="xp-bar">
+            <div class="xp-fill" id="xp-fill"></div>
+        </div>
+        <nav class="menu">
+            <button class="rpg-button" id="btnLessons">📘 Lições</button>
+            <button class="rpg-button" id="btnRevenues">🍹 Receitas</button>
+            <button class="rpg-button" id="btnCommunity">👥 Comunidade</button>
+        </nav>
+    </section>
+
+  <!-- LIÇÕES -->
+  <section id="lessons" class="content-section lessons ">
+    <div class="cardLessons" id="cardLessons">
+      <h3>Introdução ao Bar</h3>
+      <p>Ser Bartender não é fazer drinks</p>
+      <button class="rpg-button" id="btnIntro">Iniciar</button>
+    </div>
+
+    <div class="cardLessons" id="cardWork">
+      <h3>Técnicas de Preparo</h3>
+      <p>Shake, Dry Shake, Roll, Stirred, Built ... </p>
+      <button class="rpg-button" id="btnWork">Iniciar</button>
+    </div>
+    <div class="cardLessons" id="cardSale">
+      <h3>Técnicas de Vendas</h3>
+      <p>Gatilhos, Objeções, Escopo </p>
+      <button class="rpg-button" id="btnSale">Iniciar</button>
+    </div>
+  </section>
+
+  <!-- RECEITAS -->
+<section id="revenues" class="content-section revenues ">
+    <div class="cardRevenues minHeight" id="cardCaipirinha">
+        <div class="tittleCardRevenues">
+        <span>
+            <h2>Caipirinha</h2>
+            <h5>(Drink Mounted)</h5>
+        </span>
+        <div class="imgFalse"></div>
+        </div>
+      <div class="textCardRevenues">
+      <ul>
+        <li>1 Limão Médio</li>
+        <li>50ml de Cachaça</li>
+        <li>Açucar a gosto</li>
+      </ul>
+      <br>
+      <h3>Preparo</h3>
+      <br>
+      <ol>
+        <li>No copo o limão cortado em partes menores</li>
+        <li>Gelo</li>
+        <li>Xarope</li>
+        <li>Cachaça</li>
+        <li>Stirred</li>
+      </ol>
+      <br>
+      <h3>Uma História</h3>
+      <p>Criado como remédio para gripe, onde se misturava alho, limão e cachaça, caiu no gosto das pessoas que passaram a tomar como bebida. Com o tempo se retirou o alho e continuou a ser apreciado como bebida típica, pela simplicidade e sabor equilibrado. Por ser do interior carrega o nome como homenagem a sua origem caipira. Atualmente junto do rabo de galo, representam o Brasil por todo o mundo</p>
+      </div>
+    </div>
+        <div class="cardRevenues minHeight" id="cardMargarita">
+        <div class="tittleCardRevenues">
+        <span>
+            <h2>Margarita</h2>
+            <h5>(Drink Shake)</h5>
+        </span>
+        <div class="imgFalse"></div>
+        </div>
+      <div class="textCardRevenues">
+      <ul>
+        <li>30ml de Suco de Limão</li>
+        <li>30ml de Licor de Laranja</li>
+        <li>60ml de Tequila</li>
+        <li>Sal na Borda</li>
+      </ul>
+      <br>
+      <h3>Preparo</h3>
+      <br>
+      <ol>
+        <li>Joga tudo na coqueleira com gelo</li>
+        <li>Shake</li>
+        <li>Sal na borda da taça (retira o excesso da parte interna)</li>
+        <li>Double Coercion</li>
+      </ol>
+      <br>
+      <h3>Uma História</h3>
+      <p>Em um bar havia uma garota de programa que frequentava e gostava muito de tequila, certo dia pediu pro bartender fazer uma bebida especial para ela, ele então criou esse drink e colocou o nome dela em homenagem.</p>
+      </div>
+    </div>
+        <div class="cardRevenues minHeight" id="cardWhiskeySour">
+        <div class="tittleCardRevenues">
+        <span>
+            <h2>Whiskey Sour</h2>
+            <h5>(Drink Shake)</h5>
+        </span>
+        <div class="imgFalse"></div>
+        </div>
+      <div class="textCardRevenues">
+      <ul>
+        <li>30ml de Suco de Limão</li>
+        <li>60ml de Whiskey ou Whisky</li>
+        <li>Açucar a gosto</li>
+        <li>Clara de Ovo (opcional)</li>
+      </ul>
+      <br>
+      <h3>Preparo</h3>
+      <br>
+      <ol>
+        <li>Adiciona tudo na coqueleira</li>
+        <li>Shake ou Dry Shake (faz mais espuma)</li>
+        <li>Double Coercion em um copo baixo com gelo</li>
+        <li>Guarnição Opcional : cereja marraquino e meia lua de limão</li>
+      </ol>
+      <br>
+      <h3>Uma História</h3>
+      <p>Um homem gostava de adicionar em seu Whiskey limão para trazer um sabor azedo, por isso do nome. Com o tempo variás pessoas começaram a pedir igual e para aumentar o consumo de mais pessoas adicionaram açucar e gelo. Surge ai o drink. A clara de ovo veio apenas para trazer uma textura para o drink</p>
+      </div>
+    </div>
+  </section>
+  <!-- COMUNIDADE -->
+
+</main>
+
+<script src="script/base.js"></script>
+</body>
+</html>
